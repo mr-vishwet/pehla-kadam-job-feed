@@ -125,7 +125,8 @@ button:disabled{opacity:.55; cursor:not-allowed}
 .search input{width:100%; font:inherit; font-size:var(--text-body); font-weight:500; height:var(--control); padding:0 52px 0 var(--space-4); border:1px solid var(--color-rule-2); border-radius:var(--radius-input); background:var(--color-white); color:var(--color-ink); box-shadow:var(--shadow-card)}
 .search input::placeholder{color:var(--color-muted); font-weight:400}
 .search input:focus{outline:3px solid var(--color-teal-deep); outline-offset:2px; border-color:var(--color-teal)}
-.search .mag{position:absolute; right:var(--space-4); top:50%; transform:translateY(-50%); width:20px; height:20px; pointer-events:none; color:var(--color-ink)}
+.search-box{position:relative}
+.search-box .mag{position:absolute; right:var(--space-4); top:50%; transform:translateY(-50%); width:20px; height:20px; pointer-events:none; color:var(--color-ink)}
 .result-line{display:flex; justify-content:space-between; align-items:baseline; margin:var(--space-3) 0 0; font-size:var(--text-small)}
 .result-line strong{font-family:var(--font-outlier); font-weight:500; font-variant-numeric:tabular-nums}
 .clear-btn{color:var(--color-teal-deep); font-weight:500; font-size:var(--text-small); text-decoration:underline; text-underline-offset:3px}
@@ -415,8 +416,10 @@ footer p{color:var(--color-muted); font-size:var(--text-small); margin:var(--spa
     <div class="live-banner" id="liveBanner" hidden><span class="live-dot" aria-hidden="true"></span><strong id="liveBannerTitle">Live jobs from Arbeitnow.</strong> <span id="liveBannerText"></span> <a id="liveBannerLink" href="https://www.arbeitnow.com" target="_blank" rel="noopener">arbeitnow.com</a></div>
     <div class="search">
       <label for="q">Search roles</label>
-      <input id="q" type="search" placeholder="Search roles, e.g. analyst" autocomplete="off" spellcheck="false">
-      <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <div class="search-box">
+        <input id="q" type="search" placeholder="Search roles, e.g. analyst" autocomplete="off" spellcheck="false">
+        <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </div>
       <div class="result-line">
         <span><strong class="tabular-nums" id="resultCount">164</strong> <span id="resultWord">roles</span><span id="resultWhere"></span></span>
         <button class="clear-btn" id="clearAll" hidden>Clear search</button>
@@ -479,8 +482,10 @@ footer p{color:var(--color-muted); font-size:var(--text-small); margin:var(--spa
     </div>
     <div class="search" style="margin-top:20px">
       <label for="sq">Search messages</label>
-      <input id="sq" type="search" placeholder="Search messages, e.g. refund" autocomplete="off" spellcheck="false">
-      <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <div class="search-box">
+        <input id="sq" type="search" placeholder="Search messages, e.g. refund" autocomplete="off" spellcheck="false">
+        <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </div>
       <div class="result-line">
         <span><strong class="tabular-nums" id="supportCount">200</strong> <span>messages</span><span id="supportWhere"></span></span>
         <button class="clear-btn" id="clearSupport" hidden>Clear search</button>
