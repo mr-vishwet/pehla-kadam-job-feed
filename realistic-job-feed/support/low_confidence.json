@@ -1,0 +1,98 @@
+[
+  {
+    "message_id": "M010",
+    "message": "sir paisa kat gaya but course nahi khula asap",
+    "hit_intents": [
+      "payment_failed",
+      "course_access"
+    ],
+    "matched": [
+      "paisa kat gaya"
+    ],
+    "assigned": "payment_failed"
+  },
+  {
+    "message_id": "M022",
+    "message": "after certificate will companies call me ?",
+    "hit_intents": [
+      "job_guarantee_question",
+      "certificate_not_received"
+    ],
+    "matched": [
+      "companies call me"
+    ],
+    "assigned": "job_guarantee_question"
+  },
+  {
+    "message_id": "M050",
+    "message": "Please help. after certificate will companies call me",
+    "hit_intents": [
+      "job_guarantee_question",
+      "certificate_not_received"
+    ],
+    "matched": [
+      "companies call me"
+    ],
+    "assigned": "job_guarantee_question"
+  },
+  {
+    "message_id": "M115",
+    "message": "after certificate will companies call me pls",
+    "hit_intents": [
+      "job_guarantee_question",
+      "certificate_not_received"
+    ],
+    "matched": [
+      "companies call me"
+    ],
+    "assigned": "job_guarantee_question"
+  },
+  {
+    "message_id": "M123",
+    "message": "after certificate will companies call me",
+    "hit_intents": [
+      "job_guarantee_question",
+      "certificate_not_received"
+    ],
+    "matched": [
+      "companies call me"
+    ],
+    "assigned": "job_guarantee_question"
+  },
+  {
+    "message_id": "M152",
+    "message": "paisa kat gaya but course nahi khula thanks",
+    "hit_intents": [
+      "payment_failed",
+      "course_access"
+    ],
+    "matched": [
+      "paisa kat gaya"
+    ],
+    "assigned": "payment_failed"
+  },
+  {
+    "message_id": "M160",
+    "message": "Bhai paisa kat gaya but course nahi khula",
+    "hit_intents": [
+      "payment_failed",
+      "course_access"
+    ],
+    "matched": [
+      "paisa kat gaya"
+    ],
+    "assigned": "payment_failed"
+  },
+  {
+    "message_id": "M200",
+    "message": "hello sir, after certificate will companies call me ?",
+    "hit_intents": [
+      "job_guarantee_question",
+      "certificate_not_received"
+    ],
+    "matched": [
+      "companies call me"
+    ],
+    "assigned": "job_guarantee_question"
+  }
+]
