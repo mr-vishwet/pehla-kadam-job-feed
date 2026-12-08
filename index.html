@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresher feed, Pehla Kadam, Nov 2026</title>
+<meta name="description" content="164 fresher roles from Pehla Kadam, November 2026. Search roles and filter by city. Data is fictional.">
+<link rel="icon" href="data:,">
+<style>
+/* Hallmark · theme: Cobalt · idea: "a ruled technical ledger of fresher roles: one count, one search, city bars as the filter" · vibe: "restrained, exact, product-led" · posture: restrained · hero: custom · shape: ruled rows · nav: ledger masthead · footer: ledger table · job: find a fresher role by city or search · genre: modern-minimal · mode: Operate */
+/* Hallmark · pre-emit critique: P5 H5 E4 S4 R5 V5 · weakest: S, a ruled list could be any feed; led with the real count and the city ledger so it belongs to this feed */
+@font-face{font-family:"Familjen Grotesk"; font-style:normal; font-weight:500 600; font-display:swap; src:url("fonts/familjen-grotesk.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans"; font-style:normal; font-weight:400 500; font-display:swap; src:url("fonts/ibm-plex-sans.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono"; font-style:normal; font-weight:400 500; font-display:swap; src:url("fonts/jetbrains-mono.woff2") format("woff2")}
+:root{
+  --color-paper:oklch(98.6% 0.005 250); --color-paper-2:oklch(96.2% 0.008 252); --color-paper-3:oklch(93% 0.011 252);
+  --color-ink:oklch(21% 0.028 262); --color-ink-2:oklch(36% 0.022 260); --color-muted:oklch(50% 0.018 258);
+  --color-rule:oklch(90% 0.009 252); --color-rule-2:oklch(83% 0.012 252);
+  --color-accent:oklch(52% 0.19 258); --color-accent-deep:oklch(43% 0.2 262); --color-accent-edge:oklch(39% 0.16 260);
+  --color-accent-wash:oklch(95% 0.028 256); --color-accent-ink:oklch(99.4% 0.003 250); --color-focus:oklch(52% 0.19 258);
+  --color-key-face:oklch(99.4% 0.003 250); --color-key-edge:oklch(80% 0.016 254);
+  --color-scrim:oklch(21% 0.028 262 / 0.7);
+  --font-display:"Familjen Grotesk",system-ui,sans-serif; --font-body:"IBM Plex Sans",system-ui,sans-serif;
+  --font-outlier:"JetBrains Mono",ui-monospace,monospace;
+  --radius-card:8px; --radius-input:6px;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-5:20px; --space-6:24px; --space-8:32px; --space-10:40px; --space-16:64px;
+  --control:56px; --container:880px;
+  --text-small:14px; --text-body:16px; --text-title:20px;
+  --text-section:clamp(24px,3.5vw,32px); --text-h1:clamp(34px,6vw,52px); --text-count:72px;
+  --shadow-card:0 1px 2px oklch(21% 0.028 262 / 0.06);
+  --shadow-key:0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(21% 0.028 262 / 0.28), inset 0 1px 0 oklch(100% 0 0 / 0.9);
+  --shadow-key-accent:0 3px 0 0 var(--color-accent-edge), 0 6px 8px -4px oklch(30% 0.12 260 / 0.45), inset 0 1px 0 oklch(100% 0 0 / 0.22);
+  --shadow-key-press:inset 0 1px 2px oklch(21% 0.028 262 / 0.14);
+  --dur-1:.2s; --dur-2:.3s;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{color-scheme:light; scrollbar-color:var(--color-accent) var(--color-paper-2); caret-color:var(--color-accent)}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--color-paper); color:var(--color-ink); font-family:var(--font-body); font-size:var(--text-body); line-height:1.5}
+.wrap{max-width:var(--container); margin:0 auto; padding:0 var(--space-4) var(--space-16)}
+a{color:var(--color-accent-deep); text-decoration-color:var(--color-rule-2); text-underline-offset:0.2em}
+a:hover{text-decoration-color:var(--color-accent)}
+button{font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.55; cursor:not-allowed}
+:focus-visible{outline:3px solid var(--color-focus); outline-offset:2px}
+::selection{background:var(--color-accent); color:var(--color-accent-ink)}
+
+/* ---------- ledger masthead ---------- */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:var(--space-4); padding:var(--space-4) 0 var(--space-3); border-bottom:1px solid var(--color-ink)}
+.word{font-family:var(--font-display); font-weight:600; font-size:var(--text-title); letter-spacing:-0.028em; white-space:nowrap}
+.word .dot{color:var(--color-accent)}
+.masthead .date{font-family:var(--font-outlier); font-size:var(--text-small); color:var(--color-muted); font-variant-numeric:tabular-nums}
+
+/* ---------- hero ---------- */
+.hero{padding:var(--space-8) 0 var(--space-6)}
+.count-row{display:flex; align-items:baseline; gap:var(--space-3); flex-wrap:wrap}
+.count{font-family:var(--font-display); font-weight:600; font-size:var(--text-count); line-height:1; letter-spacing:-0.028em; font-variant-numeric:tabular-nums}
+.count-label{font-family:var(--font-display); font-weight:600; font-size:var(--text-title); letter-spacing:-0.028em}
+.count-sub{font-size:var(--text-small); color:var(--color-muted); width:100%}
+.hero h1{margin:var(--space-6) 0 0; font-family:var(--font-display); font-weight:600; font-size:var(--text-h1); line-height:1.04; letter-spacing:-0.028em; text-wrap:balance; overflow-wrap:break-word}
+.lede{margin:var(--space-3) 0 0; color:var(--color-muted); font-size:var(--text-body); text-wrap:pretty; max-width:60ch}
+.search{margin-top:var(--space-5); position:relative}
+.search label{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+.search input{width:100%; font:inherit; font-size:var(--text-body); font-weight:500; height:var(--control); padding:0 52px 0 var(--space-4); border:1px solid var(--color-muted); border-radius:var(--radius-input); background:var(--color-key-face); color:var(--color-ink); box-shadow:var(--shadow-card)}
+.search input::placeholder{color:var(--color-muted); font-weight:400}
+.search input:focus{outline:3px solid var(--color-focus); outline-offset:2px; border-color:var(--color-accent)}
+.search .mag{position:absolute; right:var(--space-4); top:50%; transform:translateY(-50%); width:20px; height:20px; pointer-events:none; color:var(--color-ink)}
+.result-line{display:flex; justify-content:space-between; align-items:baseline; margin:var(--space-3) 0 0; font-size:var(--text-small)}
+.result-line strong{font-family:var(--font-outlier); font-weight:500; font-variant-numeric:tabular-nums}
+.clear-btn{color:var(--color-accent-deep); font-weight:500; font-size:var(--text-small); text-decoration:underline; text-underline-offset:3px}
+.hero-actions{margin-top:var(--space-5)}
+.key{display:inline-block; min-height:48px; line-height:48px; padding:0 var(--space-6); border-radius:var(--radius-input); font-family:var(--font-display); font-weight:600; font-size:var(--text-body); text-align:center; text-decoration:none; border:1px solid var(--color-rule-2); background:var(--color-key-face); color:var(--color-ink); box-shadow:var(--shadow-key); transition:transform var(--dur-1) ease, box-shadow var(--dur-1) ease}
+.key:hover{transform:translateY(-1px)}
+.key:active{transform:translateY(3px); box-shadow:var(--shadow-key-press)}
+.key--primary{background:var(--color-accent); border-color:var(--color-accent-edge); color:var(--color-accent-ink); box-shadow:var(--shadow-key-accent)}
+
+/* ---------- sections ---------- */
+section{margin-top:var(--space-10)}
+h2{font-family:var(--font-display); font-weight:600; font-size:var(--text-section); line-height:1.08; letter-spacing:-0.028em; margin:0 0 var(--space-4); text-wrap:balance}
+.section-note{color:var(--color-muted); font-size:var(--text-small); margin:-var(--space-2) 0 var(--space-4); text-wrap:pretty}
+
+/* ---------- city bars ---------- */
+.bars{display:flex; flex-direction:column; gap:var(--space-2)}
+.bar-row{display:grid; grid-template-columns:96px minmax(0,1fr) 32px; align-items:center; gap:var(--space-2); width:100%; text-align:left; padding:var(--space-3) var(--space-2); border:1px solid var(--color-paper); border-radius:var(--radius-card); transition:background-color var(--dur-1) ease, border-color var(--dur-1) ease}
+.bar-row:hover{background:var(--color-key-face); border-color:var(--color-rule)}
+.bar-row .city{font-family:var(--font-display); font-weight:500; font-size:var(--text-small); white-space:nowrap}
+.bar-row .track{display:block; height:12px; background:var(--color-paper-3); border-radius:var(--radius-input); overflow:hidden}
+.bar-row .fill{display:block; height:100%; width:0; background:var(--color-ink); border-radius:var(--radius-input)}
+.bar-row .n{font-family:var(--font-outlier); font-weight:500; font-size:var(--text-small); text-align:right; font-variant-numeric:tabular-nums}
+.bar-row[aria-pressed="true"]{border-color:var(--color-accent); background:var(--color-accent-wash)}
+.bar-row[aria-pressed="true"] .city{color:var(--color-accent-deep)}
+.bar-row[aria-pressed="true"] .fill{background:var(--color-accent)}
+.bar-row[aria-pressed="true"] .n{color:var(--color-accent-deep)}
+
+/* ---------- job list ---------- */
+.list-head{display:flex; align-items:baseline; justify-content:space-between; gap:var(--space-3); margin-top:var(--space-10); flex-wrap:wrap}
+.list-head h2{margin:0}
+.list-head .showing{font-family:var(--font-outlier); font-size:var(--text-small); color:var(--color-muted); font-variant-numeric:tabular-nums}
+#list{list-style:none; margin:var(--space-4) 0 0; padding:0; display:flex; flex-direction:column; gap:var(--space-3)}
+.card{background:var(--color-key-face); border:1px solid var(--color-rule); border-radius:var(--radius-card); box-shadow:var(--shadow-card); padding:var(--space-4); display:grid; grid-template-columns:48px minmax(0,1fr); gap:var(--space-3); cursor:pointer; text-align:left; width:100%; transition:transform var(--dur-1) ease, border-color var(--dur-1) ease}
+.card:hover{border-color:var(--color-accent); transform:translateY(-2px)}
+.card:active{transform:translateY(1px)}
+.card .idx{font-family:var(--font-outlier); font-size:var(--text-small); color:var(--color-muted); font-variant-numeric:tabular-nums; padding-top:var(--space-1)}
+.card .main{display:block; min-width:0}
+.card .role{display:block; font-family:var(--font-display); font-weight:500; font-size:var(--text-title); letter-spacing:-0.028em; line-height:1.2}
+.card .company{display:block; color:var(--color-muted); font-size:var(--text-small); margin-top:2px}
+.chips{display:flex; flex-wrap:wrap; gap:var(--space-2); margin-top:var(--space-3)}
+.chip{font-family:var(--font-display); font-weight:500; font-size:var(--text-small); border-radius:var(--radius-input); border:1px solid var(--color-rule-2); padding:var(--space-1) var(--space-3); white-space:nowrap}
+.chip--city{color:var(--color-accent-deep); border-color:var(--color-accent)}
+.chip--exp{color:var(--color-ink-2)}
+.card .date{display:block; font-family:var(--font-outlier); font-size:var(--text-small); color:var(--color-muted); font-variant-numeric:tabular-nums; margin-top:var(--space-3)}
+
+/* ---------- states ---------- */
+.state{border:1px solid var(--color-rule); border-radius:var(--radius-card); padding:var(--space-8) var(--space-4); text-align:center; background:var(--color-key-face)}
+.state strong{display:block; font-family:var(--font-display); font-weight:600; font-size:var(--text-title)}
+.state p{color:var(--color-muted); margin:var(--space-2) 0 0; font-size:var(--text-small); text-wrap:pretty}
+.state .clear-btn{margin-top:var(--space-4); display:inline-block}
+.skel-list{list-style:none; margin:var(--space-4) 0 0; padding:0; display:flex; flex-direction:column; gap:var(--space-3)}
+.skel{height:96px; border-radius:var(--radius-card); background:var(--color-key-face); border:1px solid var(--color-rule)}
+.loading-note{color:var(--color-muted); font-size:var(--text-small); text-align:center}
+
+/* ---------- detail sheet ---------- */
+.sheet-backdrop{position:fixed; inset:0; background:var(--color-scrim); z-index:40; opacity:0; pointer-events:none; transition:opacity var(--dur-1) ease-in}
+.sheet-backdrop.open{opacity:1; pointer-events:auto}
+.sheet{position:fixed; left:0; right:0; bottom:0; z-index:41; margin:0 auto; max-width:var(--container); max-height:88vh; overflow-y:auto; background:var(--color-key-face); border:1px solid var(--color-rule-2); border-bottom:0; border-radius:var(--radius-card) var(--radius-card) 0 0; padding:var(--space-4) var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom)); transform:translateY(102%); transition:transform var(--dur-1) ease}
+.sheet.open{transform:translateY(0)}
+.sheet .grab{width:40px; height:4px; border-radius:var(--radius-input); background:var(--color-rule-2); margin:0 auto var(--space-4)}
+.sheet .role{font-family:var(--font-display); font-weight:600; font-size:clamp(24px,4vw,32px); line-height:1.15; letter-spacing:-0.028em}
+.sheet .company{color:var(--color-muted); margin-top:var(--space-1)}
+.sheet dl{margin:var(--space-4) 0 0; display:grid; grid-template-columns:1fr 1fr; gap:var(--space-3)}
+.sheet dl div{border-top:1px solid var(--color-rule); padding-top:var(--space-2)}
+.sheet dt{font-family:var(--font-display); font-weight:500; font-size:var(--text-small); color:var(--color-muted)}
+.sheet dd{margin:var(--space-1) 0 0; font-weight:500}
+.sheet dd.mono{font-family:var(--font-outlier); font-weight:400; font-variant-numeric:tabular-nums}
+.sheet .sheet-actions{display:flex; gap:var(--space-2); margin-top:var(--space-4); flex-wrap:wrap}
+.sheet .source-link{display:inline-block; margin-top:var(--space-4); font-weight:500}
+.sheet .close{display:block; margin:var(--space-4) auto 0; color:var(--color-muted); font-weight:500; font-size:var(--text-small); text-decoration:underline; text-underline-offset:3px}
+
+footer{margin-top:var(--space-16); border-top:1px solid var(--color-ink); padding-top:var(--space-4)}
+footer table{width:100%; border-collapse:collapse}
+footer th,footer td{padding:var(--space-2) 0; text-align:left; font-size:var(--text-small); border-bottom:1px solid var(--color-rule)}
+footer th{font-family:var(--font-display); font-weight:500; color:var(--color-muted)}
+footer td{text-align:right; font-family:var(--font-outlier); font-weight:500; font-variant-numeric:tabular-nums}
+footer p{color:var(--color-muted); font-size:var(--text-small); margin:var(--space-4) 0 0; text-wrap:pretty}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important; transition:none !important}
+  .bar-row .fill{width:var(--w,0%)}
+}
+.card.enter{animation:rise var(--dur-2) ease-out both}
+@keyframes rise{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:translateY(0)}}
+::view-transition-old(*),::view-transition-new(*){animation-duration:var(--dur-1)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <span class="word">Pehla Kadam<span class="dot">.</span></span>
+    <span class="date">Nov 2026</span>
+  </header>
+
+  <section class="hero" aria-label="Find a fresher role">
+    <div class="count-row">
+      <span class="count" id="bigCount">164</span>
+      <span class="count-label">fresher roles</span>
+      <span class="count-sub" id="countSub">7 cities</span>
+    </div>
+    <h1>Find work<br>that fits you.</h1>
+    <p class="lede">Every role here takes 0 or 1 years.</p>
+    <div class="search">
+      <label for="q">Search roles</label>
+      <input id="q" type="search" placeholder="Search roles, e.g. analyst" autocomplete="off" spellcheck="false">
+      <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <div class="result-line">
+        <span><strong id="resultCount">164</strong> <span id="resultWord">roles</span><span id="resultWhere"></span></span>
+        <button class="clear-btn" id="clearAll" hidden>Clear search</button>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a class="key key--primary" href="#newest">Browse roles</a>
+    </div>
+  </section>
+
+  <section aria-label="Where to look first">
+    <h2>Where to look first</h2>
+    <p class="section-note">Tap a city to filter the feed. Tap it again to clear.</p>
+    <div class="bars" id="bars" role="group" aria-label="Filter by city"></div>
+  </section>
+
+  <div class="list-head" id="newest">
+    <h2>Newest</h2>
+    <span class="showing" id="showing">Showing 164 of 164</span>
+  </div>
+
+  <div id="loading" aria-live="polite">
+    <ul class="skel-list"><li class="skel"></li><li class="skel"></li><li class="skel"></li></ul>
+    <p class="loading-note">Loading the feed</p>
+    <noscript><p class="loading-note">This feed needs JavaScript to load the roles.</p></noscript>
+  </div>
+
+  <ul id="list" hidden></ul>
+
+  <div class="state" id="empty" hidden>
+    <strong>Nothing matches that yet.</strong>
+    <p>Try a different role, or clear the search and browse the whole feed.</p>
+    <button class="clear-btn" id="clearEmpty">Clear search</button>
+  </div>
+
+  <footer>
+    <table>
+      <tr><th scope="row">Posts in the raw file</th><td>325</td></tr>
+      <tr><th scope="row">After dedupe</th><td>231</td></tr>
+      <tr><th scope="row">Fresher roles in the feed</th><td>164</td></tr>
+      <tr><th scope="row">Cities in the feed</th><td>7</td></tr>
+    </table>
+    <p>Data is fictional. November 2026. Pehla Kadam hiring task.</p>
+  </footer>
+</div>
+
+<div class="sheet-backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetRole" hidden>
+  <div class="grab" aria-hidden="true"></div>
+  <div class="role" id="sheetRole"></div>
+  <div class="company" id="sheetCompany"></div>
+  <dl>
+    <div><dt>City</dt><dd id="sheetCity"></dd></div>
+    <div><dt>Experience</dt><dd id="sheetExp"></dd></div>
+    <div><dt>Posted</dt><dd class="mono" id="sheetDate"></dd></div>
+    <div><dt>Source</dt><dd>Pehla Kadam</dd></div>
+  </dl>
+  <div class="sheet-actions">
+    <a class="key key--primary" id="sheetApply" target="_blank" rel="noopener">Apply</a>
+  </div>
+  <button class="close" id="sheetClose">Close</button>
+</aside>
+
+<script>
+"use strict";
+var ALIASES = {bangalore:"Bengaluru", gurgaon:"Gurugram", delhi:"New Delhi", "navi mumbai":"Mumbai"};
+var REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function normalizeCity(city){
+  var c = city.trim().toLowerCase();
+  var hit = ALIASES[c];
+  if (hit) return hit;
+  return c.replace(/\b\w/g, function(m){ return m.toUpperCase(); });
+}
+function minYears(exp){
+  var e = exp.toLowerCase();
+  if (e.indexOf("fresher") !== -1 || e.indexOf("intern") !== -1) return 0;
+  var nums = e.match(/\d+/g);
+  return nums ? parseInt(nums[0], 10) : null;
+}
+function isFresher(job){
+  var y = minYears(job.experience);
+  return y !== null && y <= 1;
+}
+function dedupe(jobs){
+  var seen = {}, out = [];
+  jobs.forEach(function(j){
+    var k = j.company.trim().toLowerCase() + "|" + j.title.trim().toLowerCase() + "|" + normalizeCity(j.city).toLowerCase();
+    if (!seen[k]) { seen[k] = true; out.push(j); }
+  });
+  return out;
+}
+function cleanFeed(jobs){
+  return dedupe(jobs)
+    .filter(isFresher)
+    .map(function(j){
+      return {id:j.id, title:j.title, company:j.company, city:normalizeCity(j.city), experience:j.experience, posted_on:j.posted_on, url:j.url};
+    })
+    .sort(function(a,b){ return b.posted_on < a.posted_on ? -1 : (b.posted_on > a.posted_on ? 1 : 0); });
+}
+function fmtDate(iso){
+  var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var p = iso.split("-");
+  return parseInt(p[2],10) + " " + months[parseInt(p[1],10)-1] + " " + p[0];
+}
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+var feed = [], counts = {}, cityOrder = [];
+var activeCity = "All", query = "";
+var listEl = document.getElementById("list");
+var resultCountEl = document.getElementById("resultCount");
+var resultWhereEl = document.getElementById("resultWhere");
+var showingEl = document.getElementById("showing");
+var clearAllBtn = document.getElementById("clearAll");
+
+function jobById(id){
+  for (var i=0;i<feed.length;i++) if (feed[i].id === id) return feed[i];
+  return null;
+}
+function filteredRows(){
+  var q = query.trim().toLowerCase();
+  return feed.filter(function(j){
+    if (activeCity !== "All" && j.city !== activeCity) return false;
+    if (q && (j.title + " " + j.company + " " + j.city).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+}
+function renderBars(){
+  var bars = document.getElementById("bars");
+  var max = Math.max.apply(null, cityOrder.map(function(c){ return counts[c]; }));
+  bars.innerHTML = cityOrder.map(function(city){
+    var n = counts[city];
+    var pct = Math.round(n / max * 100);
+    var pressed = activeCity === city ? "true" : "false";
+    return '<button class="bar-row" data-city="' + esc(city) + '" aria-pressed="' + pressed + '">' +
+      '<span class="city">' + esc(city) + '</span>' +
+      '<span class="track"><span class="fill" style="width:' + pct + '%"></span></span>' +
+      '<span class="n">' + n + '</span></button>';
+  }).join("");
+  Array.prototype.forEach.call(bars.querySelectorAll(".bar-row"), function(btn){
+    btn.addEventListener("click", function(){
+      activeCity = (activeCity === btn.getAttribute("data-city")) ? "All" : btn.getAttribute("data-city");
+      renderAll();
+    });
+  });
+}
+function cardHTML(j, i){
+  var n = String(i + 1).padStart(2, "0");
+  return '<li><div class="card' + (i < 12 ? ' enter' : '') + '" role="button" tabindex="0" data-id="' + esc(j.id) + '" style="view-transition-name:job-' + esc(j.id) + ';animation-delay:' + Math.min(i,11)*20 + 'ms">' +
+    '<span class="idx">' + n + '</span>' +
+    '<span class="main"><span class="role">' + esc(j.title) + '</span>' +
+    '<span class="company">' + esc(j.company) + '</span>' +
+    '<span class="chips"><span class="chip chip--city">' + esc(j.city) + '</span>' +
+    '<span class="chip chip--exp">' + esc(j.experience) + '</span></span>' +
+    '<span class="date">Posted ' + fmtDate(j.posted_on) + '</span></span>' +
+    '</div></li>';
+}
+function renderList(){
+  var rows = filteredRows();
+  var empty = document.getElementById("empty");
+  resultCountEl.textContent = rows.length;
+  resultWhereEl.textContent = activeCity !== "All" ? " in " + activeCity : "";
+  showingEl.textContent = "Showing " + rows.length + " of " + feed.length;
+  clearAllBtn.hidden = !(query.trim() !== "" || activeCity !== "All");
+  if (!rows.length){
+    listEl.innerHTML = "";
+    listEl.hidden = true; empty.hidden = false;
+    return;
+  }
+  empty.hidden = true; listEl.hidden = false;
+  listEl.innerHTML = rows.map(cardHTML).join("");
+}
+function renderAll(){
+  function apply(){ renderBars(); renderList(); }
+  if (!REDUCED && document.startViewTransition){ document.startViewTransition(apply); }
+  else { apply(); }
+}
+document.addEventListener("click", function(e){
+  var card = e.target.closest(".card");
+  if (card && card.getAttribute("data-id")) openSheet(card.getAttribute("data-id"));
+});
+document.addEventListener("keydown", function(e){
+  if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("card")){
+    e.preventDefault();
+    openSheet(e.target.getAttribute("data-id"));
+  }
+});
+
+/* ---- detail sheet ---- */
+var sheet = document.getElementById("sheet");
+var backdrop = document.getElementById("backdrop");
+var lastFocus = null;
+function openSheet(id){
+  var j = jobById(id);
+  if (!j) return;
+  document.getElementById("sheetRole").textContent = j.title;
+  document.getElementById("sheetCompany").textContent = j.company;
+  document.getElementById("sheetCity").textContent = j.city;
+  document.getElementById("sheetExp").textContent = j.experience;
+  document.getElementById("sheetDate").textContent = fmtDate(j.posted_on);
+  var a = document.getElementById("sheetApply");
+  a.href = j.url;
+  lastFocus = document.activeElement;
+  sheet.hidden = false; backdrop.classList.add("open");
+  requestAnimationFrame(function(){ sheet.classList.add("open"); });
+  document.getElementById("sheetClose").focus();
+}
+function closeSheet(){
+  sheet.classList.remove("open"); backdrop.classList.remove("open");
+  setTimeout(function(){ sheet.hidden = true; }, REDUCED ? 0 : 200);
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+document.getElementById("sheetClose").addEventListener("click", closeSheet);
+backdrop.addEventListener("click", closeSheet);
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !sheet.hidden) closeSheet(); });
+
+/* ---- search + clear ---- */
+var qInput = document.getElementById("q");
+var debounce = null;
+qInput.addEventListener("input", function(){
+  clearTimeout(debounce);
+  debounce = setTimeout(function(){ query = qInput.value; renderAll(); }, 90);
+});
+function clearFilters(){
+  query = ""; qInput.value = ""; activeCity = "All";
+  renderAll(); qInput.focus();
+}
+clearAllBtn.addEventListener("click", clearFilters);
+document.getElementById("clearEmpty").addEventListener("click", clearFilters);
+
+/* ---- load ---- */
+fetch("data/jobs.json")
+  .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(function(jobs){
+    feed = cleanFeed(jobs);
+    counts = {};
+    feed.forEach(function(j){ counts[j.city] = (counts[j.city] || 0) + 1; });
+    cityOrder = Object.keys(counts).sort(function(a,b){ return counts[b] - counts[a]; });
+    document.getElementById("loading").hidden = true;
+    document.getElementById("bigCount").textContent = feed.length;
+    document.getElementById("countSub").textContent = cityOrder.length + " cities";
+    renderAll();
+  })
+  .catch(function(err){
+    document.getElementById("loading").innerHTML =
+      '<div class="state"><strong>The feed did not load.</strong><p>Check the connection and reload. (' + esc(err.message) + ')</p></div>';
+  });
+</script>
+</body>
+</html>
