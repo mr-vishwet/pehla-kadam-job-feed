@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Pehla Kadam app icon">
+  <title>Pehla Kadam, footprint with a briefcase, app icon</title>
+  <rect width="48" height="48" rx="11" fill="#00BFA6"/>
+  <!-- toe pads, small to large, arcing over the sole -->
+  <ellipse cx="13.2" cy="14.8" rx="2.5" ry="3" fill="#FFFFFF" transform="rotate(-20 13.2 14.8)"/>
+  <ellipse cx="19.2" cy="11.2" rx="2.8" ry="3.4" fill="#FFFFFF" transform="rotate(-8 19.2 11.2)"/>
+  <ellipse cx="25.8" cy="9.4" rx="3" ry="3.6" fill="#FFFFFF"/>
+  <ellipse cx="32.8" cy="10.6" rx="3.5" ry="4.2" fill="#FFFFFF" transform="rotate(14 32.8 10.6)"/>
+  <!-- sole: wide ball at the top, arch on the left, heel tapering to a tip -->
+  <path d="M12.8 26.5C11.5 20.5 15.5 15.8 23 15.8C31 15.8 38.2 19.2 38.2 25.2C38.2 29.5 35.2 32.8 30.8 35.2C27.5 37 24.5 38.6 22 41C20.6 42.4 18.4 42.3 17.9 40.3C17.4 38.2 19 35.6 17.2 32.6C15.6 30 13.8 29.5 12.8 26.5Z" fill="#FFFFFF"/>
+  <!-- yellow swoosh sweeping under the sole, the step forward -->
+  <path d="M7 40.5C13 43.5 21 44.5 28 42C33 40 37 36.5 40.5 33C35 38.5 30 42.5 23 44.5C16 46 9.5 44.5 7 40.5Z" fill="#FFC531"/>
+  <!-- briefcase cut out of the sole, in teal -->
+  <g transform="rotate(-6 27 28)">
+    <rect x="19" y="23.5" width="16" height="9.5" rx="1.2" fill="#00BFA6"/>
+    <line x1="19" y1="28.2" x2="35" y2="28.2" stroke="#FFFFFF" stroke-width="1.3"/>
+    <rect x="26.1" y="26.9" width="1.8" height="2.6" rx="0.4" fill="#FFFFFF"/>
+    <path d="M23.5 23.5v-1.8a3.5 3.5 0 0 1 7 0v1.8" fill="none" stroke="#00BFA6" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>
